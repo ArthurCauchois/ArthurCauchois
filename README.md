@@ -6,7 +6,7 @@
 
 ---
 
-## 🎬 Pipeline TD at Trimaran VFX
+## 🎬 Pipeline TD
 
 I build USD pipelines and DCC tools in Python for VFX and animation
 production. Most of that work belongs to the studio, so it isn't here.
