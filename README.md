@@ -11,7 +11,7 @@
 I build USD pipelines and DCC tools in Python for VFX and animation
 production. Everything here are personal projects, so feel free to use them !
 
-- **[td_pipeline](https://github.com/ArthurCauchois/td_pipeline)** — Houdini
+- **[TD_ToolBox)](https://github.com/ArthurCauchois/TD_ToolBox)** — Houdini
   HDAs and Python scripts for Solaris and USD
 
 ---
