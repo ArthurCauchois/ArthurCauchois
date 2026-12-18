@@ -14,8 +14,7 @@ production. Most of that work belongs to the studio, so it isn't here.
 What is here:
 
 - **[td_pipeline](https://github.com/ArthurCauchois/td_pipeline)** — Houdini
-  HDAs and Python scripts for Solaris and USD, plus notes on how a USD
-  pipeline can fit together.
+  HDAs and Python scripts for Solaris and USD
 
 ---
 
